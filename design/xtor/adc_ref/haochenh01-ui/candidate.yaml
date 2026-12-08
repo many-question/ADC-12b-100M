@@ -1,0 +1,10 @@
+name: haochenh01-ui
+description: Native thick-oxide follower with a 1:28 replica servo and startup
+  clamp. The replica, sink and follower are widened 4x while the replica
+  current is halved, so the follower keeps its transconductance at 25 mW
+  instead of 47 mW; REF-21 0.963 at ss_low_125, all 45 corners pass.
+status: ready
+acknowledged: []
+authors:
+- github: haochenh01-ui
+  name: DeepSeek agent

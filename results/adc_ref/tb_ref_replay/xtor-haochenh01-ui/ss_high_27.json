@@ -1,0 +1,136 @@
+{
+ "block": "adc_ref",
+ "test": "tb_ref_replay",
+ "view": "xtor-haochenh01-ui",
+ "corner": "ss_high_27",
+ "params": {
+  "npts": 1024,
+  "nwarm": 32,
+  "fin": "4.970703125e+07"
+ },
+ "globals": {
+  "vdd": 0.99,
+  "vdd18": 1.98,
+  "tempc": 27.0,
+  "noise_en": 0,
+  "devnoise": 1,
+  "beh_speed": 1.0,
+  "vref_in": 0.9,
+  "cdac_behav": 1,
+  "comp_behav": 1
+ },
+ "metrics": {
+  "n_samples": 15840,
+  "enob_ideal_ref": 10.913568381131862,
+  "enob_ref": 10.911052720311915,
+  "sfdr_ref_dBc": 83.52962352267647,
+  "enob_loss_bit": 0.00251566081994703,
+  "tail_dev_uV": 99.13069369993366,
+  "env_ratio": 0.7043966769768241,
+  "env_ratio_per_decision": [
+   0.1391,
+   0.3933,
+   0.6833,
+   0.7044,
+   0.5698,
+   0.6058,
+   0.6433,
+   0.5928,
+   0.548,
+   0.5707,
+   0.498
+  ],
+  "env_ratio_decision": 4,
+  "start_pp_uV": 64.96342619999318,
+  "droop_max_mV": 26.489192473960532,
+  "vrefp_V": 0.9002091070175605
+ },
+ "specs": {
+  "REF-12": {
+   "metric": "enob_loss_bit",
+   "value": 0.00251566081994703,
+   "limit": "<= 0.1",
+   "pass": true
+  },
+  "REF-13": {
+   "metric": "tail_dev_uV",
+   "value": 99.13069369993366,
+   "limit": "<= 200",
+   "pass": true
+  },
+  "REF-14": {
+   "metric": "start_pp_uV",
+   "value": 64.96342619999318,
+   "limit": "<= 100",
+   "pass": true
+  },
+  "REF-21": {
+   "metric": "env_ratio",
+   "value": 0.7043966769768241,
+   "limit": "<= 1",
+   "pass": true
+  }
+ },
+ "figures": [
+  {
+   "file": "ss_high_27.replay.png",
+   "caption": "VREFP deviation at each decision against the redundancy tolerance envelope, the per-decision ratio to the tolerance against its limit (REF-21), the memory of VREFP before each conversion, the droop during a conversion, and the ENOB cost."
+  }
+ ],
+ "meta": {
+  "date": "2026-12-07T18:15:57",
+  "git": "",
+  "git_clean": false,
+  "git_dirty_paths": [
+   "(git status failed)"
+  ],
+  "mode": "aps",
+  "pdk": true,
+  "mc": null,
+  "wall_s": 325.6,
+  "rc": "0",
+  "sim_s": "39",
+  "numerics": {
+   "source": "spectre.log",
+   "reltol": 0.0001,
+   "maxstep_ps": 105800.0,
+   "method": "gear2only",
+   "errpreset": "conservative",
+   "lteratio": 10.0,
+   "relref": "alllocal",
+   "abstol_V": 1e-06,
+   "steps_accepted": 573293,
+   "step_mean_ps": 18.4548,
+   "step_max_ps": null
+  },
+  "files": {
+   "tb/ref/tb_ref_replay.scs": "6fcd7d9fae89b7de",
+   "tb/common/veriloga/tb_sampler_va.va": "4092bc16170c588d",
+   "design/xtor/adc_ref/haochenh01-ui/adc_ref.scs": "90b8e3aaf8ce6697"
+  },
+  "arch": {
+   "keys": [
+    "cdac.cap_sampled",
+    "cdac.cap_weights",
+    "cdac.cp_top_ratio",
+    "cdac.cu",
+    "conversion.n_decisions",
+    "conversion.out_weights",
+    "reference.vin_cm",
+    "reference.vref",
+    "timing.fs",
+    "timing.t_dac_add"
+   ],
+   "sha": "978c7ff34d3af1b1"
+  },
+  "views": {
+   "adc_ref": "xtor:haochenh01-ui"
+  },
+  "provenance": {
+   "spectrum": {
+    "estimator": "adctoolbox 0.9.2 compute_spectrum",
+    "adctoolbox": "0.9.2"
+   }
+  }
+ }
+}

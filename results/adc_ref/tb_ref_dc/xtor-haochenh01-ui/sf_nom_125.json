@@ -1,0 +1,85 @@
+{
+ "block": "adc_ref",
+ "test": "tb_ref_dc",
+ "view": "xtor-haochenh01-ui",
+ "corner": "sf_nom_125",
+ "params": {},
+ "globals": {
+  "vdd": 0.9,
+  "vdd18": 1.8,
+  "tempc": 125.0,
+  "noise_en": 0,
+  "devnoise": 1,
+  "beh_speed": 1.0,
+  "vref_in": 0.9,
+  "cdac_behav": 1,
+  "comp_behav": 1
+ },
+ "metrics": {
+  "vrefp_err_mV": -0.3495529048687107,
+  "vcm_V": 0.4498252235475659,
+  "i18_uA": 12349.89747122879,
+  "i09_uA": -0.0,
+  "iin_uA": 0.0,
+  "loadreg_mV": 1.035523935860705,
+  "line_mV_per_V": 0.1231658999637702
+ },
+ "specs": {
+  "REF-01": {
+   "metric": "vrefp_err_mV",
+   "value": -0.3495529048687107,
+   "limit": "-5 .. 5",
+   "pass": true
+  },
+  "REF-02": {
+   "metric": "vcm_V",
+   "value": 0.4498252235475659,
+   "limit": "0.44 .. 0.46",
+   "pass": true
+  },
+  "REF-04": {
+   "metric": "line_mV_per_V",
+   "value": 0.1231658999637702,
+   "limit": "<= 5",
+   "pass": true
+  },
+  "REF-11": {
+   "metric": "iin_uA",
+   "value": 0.0,
+   "limit": "<= 1",
+   "pass": true
+  }
+ },
+ "figures": [
+  {
+   "file": "sf_nom_125.dc.png",
+   "caption": "VREFP against load current and against the 1.8 V supply, VCM against load, and the operating-point values against their limits."
+  }
+ ],
+ "meta": {
+  "date": "2026-12-07T18:01:21",
+  "git": "",
+  "git_clean": false,
+  "git_dirty_paths": [
+   "(git status failed)"
+  ],
+  "mode": "aps",
+  "pdk": true,
+  "mc": null,
+  "wall_s": 129.9,
+  "rc": "0",
+  "sim_s": "14",
+  "numerics": {},
+  "files": {
+   "tb/ref/tb_ref_dc.scs": "0013d586de2fc7fa",
+   "design/xtor/adc_ref/haochenh01-ui/adc_ref.scs": "90b8e3aaf8ce6697"
+  },
+  "arch": {
+   "keys": [],
+   "sha": "44136fa355b3678a"
+  },
+  "views": {
+   "adc_ref": "xtor:haochenh01-ui"
+  }
+ }
+}

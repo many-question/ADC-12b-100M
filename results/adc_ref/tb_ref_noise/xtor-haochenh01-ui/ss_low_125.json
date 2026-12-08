@@ -1,0 +1,67 @@
+{
+ "block": "adc_ref",
+ "test": "tb_ref_noise",
+ "view": "xtor-haochenh01-ui",
+ "corner": "ss_low_125",
+ "params": {},
+ "globals": {
+  "vdd": 0.81,
+  "vdd18": 1.62,
+  "tempc": 125.0,
+  "noise_en": 0,
+  "devnoise": 1,
+  "beh_speed": 1.0,
+  "vref_in": 0.9,
+  "cdac_behav": 1,
+  "comp_behav": 1
+ },
+ "metrics": {
+  "noise_uV": 73.35112637813685,
+  "noise_lf_uV": 24.940804234737005,
+  "noise_total_uV": 77.47536032066506,
+  "vcm_noise_uV": 56.18776527366425,
+  "vcm_noise_lf_uV": 12.801990133193668,
+  "vcm_noise_total_uV": 57.62773566451123
+ },
+ "specs": {},
+ "specs_na": {
+  "REF-08": {
+   "metric": "noise_uV",
+   "value": 73.35112637813685,
+   "limit": "<= 120",
+   "corners": "typ"
+  }
+ },
+ "figures": [
+  {
+   "file": "ss_low_125.psd.png",
+   "caption": "Noise spectral density of VREFP and VCM with the 10 kHz start of the integration band, and the integrated rms noise against the limit."
+  }
+ ],
+ "meta": {
+  "date": "2026-12-07T18:04:23",
+  "git": "",
+  "git_clean": false,
+  "git_dirty_paths": [
+   "(git status failed)"
+  ],
+  "mode": "aps",
+  "pdk": true,
+  "mc": null,
+  "wall_s": 131.9,
+  "rc": "0",
+  "sim_s": "15",
+  "numerics": {},
+  "files": {
+   "tb/ref/tb_ref_noise.scs": "84d502cf3c89a7b1",
+   "design/xtor/adc_ref/haochenh01-ui/adc_ref.scs": "90b8e3aaf8ce6697"
+  },
+  "arch": {
+   "keys": [],
+   "sha": "44136fa355b3678a"
+  },
+  "views": {
+   "adc_ref": "xtor:haochenh01-ui"
+  }
+ }
+}
